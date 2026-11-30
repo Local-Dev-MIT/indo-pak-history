@@ -8,6 +8,8 @@ video_files:
   video_captions_resources:
   - file: /courses/iph100-history-of-pak-and-india-spring-2025/lecture_1_es_captions.vtt
     language: es
+  - file: /courses/iph100-history-of-pak-and-india-spring-2025/lecture-1_captions.vtt
+    language: en
   - file: /courses/iph100-history-of-pak-and-india-spring-2025/lecture-1_captionsfr.vtt
     language: fr
   - file: /courses/iph100-history-of-pak-and-india-spring-2025/spanish-subtitles.vtt
