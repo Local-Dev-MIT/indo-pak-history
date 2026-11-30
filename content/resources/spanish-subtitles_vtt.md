@@ -4,5 +4,5 @@ file: /ol-ocw-studio-app-local/courses/iph100-history-of-pak-and-india-spring-20
 language: es
 resourcetype: Other
 title: spanish-subtitles_vtt
-uid: 86e1e7de-c964-434d-99d8-55240a987dca
+uid: ffe6d760-cbd6-4f40-a49c-56109c6dfa2e
 ---
